@@ -1,6 +1,6 @@
 # Project explained
 
-🇫🇷 [Version française](Explication-du-projet) · 📊 [Interactive report](https://aishwaryamarkandu.github.io/credit-card-fraud-detection/)
+📊 [Interactive report](https://aishwaryamarkandu.github.io/credit-card-fraud-detection/)
 
 This page answers three simple questions: what a false alarm costs, what the analysis is for, and who decides.
 
@@ -44,7 +44,7 @@ This is a demonstration project for a portfolio, not an assignment for a real ba
 
 # Explication du projet
 
-🇬🇧 [English version](Project-explained) · 📊 [Rapport interactif](https://aishwaryamarkandu.github.io/credit-card-fraud-detection/fr/)
+📊 [Rapport interactif](https://aishwaryamarkandu.github.io/credit-card-fraud-detection/fr/)
 
 Cette page répond à trois questions simples : que coûte une fausse alerte, à quoi sert l'analyse, et qui décide.
 
